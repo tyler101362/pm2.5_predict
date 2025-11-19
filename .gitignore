@@ -1,0 +1,8 @@
+.vscode/
+cleandata/
+data/
+json/
+model/
+change.py
+datacleaning.py
+mergedata.py
